@@ -1,0 +1,300 @@
+\documentclass[10pt,a4paper]{article}
+
+% =========================================================
+% PACKAGES
+% =========================================================
+\usepackage[a4paper,margin=0.62in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+% =========================================================
+% COLOR
+% =========================================================
+\definecolor{sectioncolor}{HTML}{174A6E}
+
+% =========================================================
+% PAGE SETTINGS
+% =========================================================
+\pagestyle{empty}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\hypersetup{
+    colorlinks=true,
+    urlcolor=sectioncolor
+}
+
+\setlist[itemize]{
+    leftmargin=1.25em,
+    itemsep=1.5pt,
+    topsep=2pt,
+    parsep=0pt
+}
+
+% =========================================================
+% SECTION STYLE
+% =========================================================
+\titleformat{\section}
+    {\large\bfseries\color{sectioncolor}}
+    {}
+    {0pt}
+    {}
+    [\vspace{1pt}\titlerule]
+
+\titlespacing{\section}
+    {0pt}
+    {8pt}
+    {4pt}
+
+% =========================================================
+% CUSTOM COMMANDS
+% =========================================================
+
+\newcommand{\project}[2]{
+    \textbf{#1} \hfill \textit{#2}
+    \vspace{2pt}
+}
+
+\newcommand{\education}[4]{
+    \textbf{#1} \hfill \textbf{#2}\\
+    \textit{#3}\\
+    #4
+}
+
+% =========================================================
+% DOCUMENT
+% =========================================================
+
+\begin{document}
+
+% =========================================================
+% HEADER
+% =========================================================
+
+\begin{center}
+
+    {\fontsize{25}{29}\selectfont\bfseries SAYAN PARAL}
+
+    \vspace{3pt}
+
+    {\large\color{sectioncolor}\textbf{BCA Student}}
+
+    \vspace{5pt}
+
+    \small
+    +91 94753 89469
+    \quad $\vert$ \quad
+    \href{mailto:paral7498@gmail.com}
+    {paral7498@gmail.com}
+
+    \qquad
+
+    \href{https://www.linkedin.com/in/sayan-paral-2854a3326/}
+    {linkedin.com/in/sayanparal}
+    \quad $\vert$ \quad
+    \href{https://github.com/Sayanme-crypto}
+    {github.com/Sayanme-crypto}
+
+    \qquad
+
+    Kolkata, West Bengal, India
+
+\end{center}
+
+% =========================================================
+% CAREER OBJECTIVE
+% =========================================================
+
+\section{\textbf{Career Objective}}
+
+BCA student passionate about software development and turning ideas into practical digital solutions. Familiar with programming, Machine Learning, web development, databases, and software engineering concepts, with hands-on experience building academic and personal projects. Comfortable working with technologies such as Python, Java, C/C++, JavaScript, HTML, CSS, and SQL. A quick learner with strong problem-solving skills, eager to gain real-world experience and grow as a software engineer.
+
+% =========================================================
+% EDUCATION
+% =========================================================
+
+\section{Education}
+
+\education
+    {Bachelor of Computer Applications (BCA):}
+    {2023--2027}
+    {Meghnad Saha Institute of Technology / MAKAUT}
+    {CGPA: 7.42/10 \quad | \quad Kolkata, West Bengal}
+
+\vspace{4pt}
+\qquad
+
+\education
+    {Higher Secondary Education (Class XII):}
+    {2023}
+    {Balichak Bhajahari Institution}
+    {Percentage: 67.8\% \quad | \quad WBCHSE}
+
+\vspace{4pt}
+\qquad
+
+\education
+    {Secondary Education (Class X):}
+    {2021}
+    {Balichak Bhajahari Institution}
+    {Percentage: 77.43\% \quad | \quad WBBSE}
+
+% =========================================================
+% TECHNICAL SKILLS
+% =========================================================
+
+\section{Technical Skills}
+
+\textbf{Programming Languages:}
+C, C++, Java, Python
+
+\textbf{Web Technologies:}
+HTML, CSS, JavaScript, MERN
+
+\textbf{Database:}
+MySQL, SQL
+
+\textbf{Tools:}
+Git, GitHub, Visual Studio Code, Apache NetBeans 
+
+\textbf{Core Concepts:}
+Data Structures, Object-Oriented Programming, DBMS,
+Operating Systems, Computer Networks
+
+% =========================================================
+% ACADEMIC PROJECTS
+% =========================================================
+
+\section{Academic Projects}
+
+\project
+    {Campus Canteen Pre-Order System}
+    {Java, Advance Java}
+
+\begin{itemize}
+
+    \item Developed a Campus Canteen Pre-Order System using Java, Advanced Java, and NetBeans to streamline food ordering and reduce waiting time for students.
+
+    \item Implemented features for menu management, student orders, order tracking, and database connectivity.
+
+    \item Applied JDBC and MySQL for efficient storage and retrieval of user and order data.
+
+    \item Designed a simple and user-friendly interface to make the pre-ordering process convenient and accessible.
+
+\end{itemize}
+
+\vspace{3pt}
+
+\project
+    {Personal Portfolio Website}
+    {HTML, CSS, JavaScript}
+
+\begin{itemize}
+
+    \item Designed and developed a responsive personal portfolio
+    website to showcase education, technical skills, projects,
+    and achievements.
+
+    \item Implemented interactive elements using JavaScript and
+    created responsive layouts using HTML and CSS.
+
+    \item Structured the website with a clean and accessible user
+    interface suitable for desktop and mobile devices.
+
+\end{itemize}
+
+\vspace{3pt}
+
+\project
+    {Mutual Fund}
+    {HTML, CSS, JavaScript}
+
+\begin{itemize}
+
+    \item Mutual Fund Management System using HTML, CSS, JavaScript, and MERN stack in Apache NetBeans to provide an easy platform for exploring and managing mutual fund investments.
+
+    \item Implemented features for fund browsing, investor registration, investment tracking, and portfolio management.
+
+    \item Developed a responsive and user-friendly interface with efficient data handling using MongoDB and MERN technologies.
+
+\end{itemize}
+
+% =========================================================
+% CERTIFICATIONS
+% =========================================================
+
+\section{Certifications}
+
+\begin{itemize}
+
+    \item Advance Java Programming -- MSIT, 2026
+
+    \item Web Development -- ESC (Internships | Training | Project) / Meghnad Saha Institute of Technology (MSIT), 2025
+
+    \item Skill Build -- IBM SkillsBuild / IBM, 2025
+
+\end{itemize}
+
+% =========================================================
+% ACHIEVEMENTS
+% =========================================================
+
+\section{Achievements}
+
+\begin{itemize}
+
+    \item Participated in coding competitions, technical events,
+    workshops, or hackathons.
+
+    \item Completed academic projects demonstrating practical
+    programming and problem-solving skills.
+
+    \item Participated in college-level technical and
+    extracurricular activities.
+
+\end{itemize}
+
+% =========================================================
+% COURSEWORK
+% =========================================================
+
+\section{Relevant Coursework}
+
+Data Structures and Algorithms \textbullet{}
+Object-Oriented Programming \textbullet{}
+Database Management Systems \textbullet{}
+Operating Systems \textbullet{}
+Computer Networks \textbullet{}
+Software Engineering \textbullet{}
+Web Development \textbullet{}
+Machine Learning
+
+% =========================================================
+% SOFT SKILLS
+% =========================================================
+
+\section{Soft Skills}
+
+Problem Solving \textbullet{}
+Communication \textbullet{}
+Teamwork \textbullet{}
+Time Management \textbullet{}
+Adaptability \textbullet{}
+Quick Learning
+
+% =========================================================
+% LANGUAGES
+% =========================================================
+
+\section{Languages}
+
+English \quad | \quad Hindi \quad | \quad Bengali
+
+\end{document}
+```
